@@ -29,5 +29,5 @@ Contador sincrónico reversible de 2 bits, diseñado con tablas de excitación y
   
 ## 📫 Contacto
 
-[![LinkedIn](www.linkedin.com/in/pedro-labollita-436012367)
-[![Email](mailto:labollita.epdro@gmail.com)
+- **LinkedIn:** [pedro-labollita](https://www.linkedin.com/in/pedro-labollita-436012367)
+- **Email:** [tu-email@ejemplo.com](mailto:labollita.pedro@gmail.com)
